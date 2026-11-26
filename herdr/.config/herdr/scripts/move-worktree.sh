@@ -7,6 +7,8 @@
 #   move-worktree.sh up|down
 
 set -u
+# Launched by the brew-service server, whose PATH lacks Homebrew (jq, herdr).
+PATH=/opt/homebrew/bin:$PATH
 
 dir=${1:-}
 case $dir in up|down) ;; *) echo "usage: $0 up|down" >&2; exit 2 ;; esac

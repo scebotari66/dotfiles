@@ -5,6 +5,8 @@
 #   close-other-tabs.sh [-y]   # without -y, asks y/N first
 
 set -u
+# Launched by the brew-service server, whose PATH lacks Homebrew (jq, herdr).
+PATH=/opt/homebrew/bin:$PATH
 command -v jq >/dev/null 2>&1 || { echo "jq not found"; sleep 2; exit 1; }
 
 # `tab list` spans all workspaces; the focused tab tells us which one we're in.
