@@ -121,6 +121,13 @@ type = "shell"
 command = "~/.config/herdr/scripts/move-worktree.sh down"
 description = "move worktree down"
 
+# Close every tab in the workspace except the focused one (no confirmation).
+[[keys.command]]
+key = "prefix+shift+o"
+type = "shell"
+command = "~/.config/herdr/scripts/close-other-tabs.sh -y"
+description = "close all other tabs in workspace"
+
 # Legacy indexed shortcut config is still parsed for compatibility.
 # Prefer switch_tab, switch_workspace, and focus_agent for new configs.
 # [keys.indexed]
