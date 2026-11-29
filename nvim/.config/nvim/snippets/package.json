@@ -1,0 +1,11 @@
+{
+  "name": "personal-snippets",
+  "contributes": {
+    "snippets": [
+      {
+        "language": ["javascript", "javascriptreact", "typescript", "typescriptreact", "vue"],
+        "path": "./javascript.json"
+      }
+    ]
+  }
+}

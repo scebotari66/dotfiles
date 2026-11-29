@@ -1,0 +1,41 @@
+{
+  "Anonymous function": {
+    "prefix": "fu",
+    "body": "function($1) {$2}",
+    "description": "Anonymous function"
+  },
+  "Arrow function": {
+    "prefix": "fa",
+    "body": "($1) => {$2}",
+    "description": "Arrow function"
+  },
+  "Function context call": {
+    "prefix": "fcc",
+    "body": "call(this$1);",
+    "description": "Function context call"
+  },
+  "Function context apply": {
+    "prefix": "fca",
+    "body": "apply(this$1, arguments$2);",
+    "description": "Function context apply"
+  },
+  "IIFE": {
+    "prefix": "iife",
+    "body": [
+      "(function(${1:window}) {",
+      "\t$0",
+      "}($1))"
+    ],
+    "description": "Immediately-Invoked Function Expression"
+  },
+  "console.log": {
+    "prefix": "cl",
+    "body": "console.log($1)",
+    "description": "console.log"
+  },
+  "console.log arguments": {
+    "prefix": "cla",
+    "body": "console.log(arguments);",
+    "description": "console.log(arguments)"
+  }
+}

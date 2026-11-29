@@ -1,0 +1,26 @@
+-- TODO: bring back multi-cursor editing (vim-visual-multi was really useful).
+-- LazyVim's <C-Up>/<C-Down> resize windows, so add-cursor moves to <M-Up>/<M-Down>.
+-- Uncomment to enable:
+--
+-- return {
+--   {
+--     "mg979/vim-visual-multi",
+--     branch = "master",
+--     keys = {
+--       { "<C-n>", mode = { "n", "x" }, desc = "Multi-cursor: add next match" },
+--       { "<M-Down>", desc = "Multi-cursor: add cursor down" },
+--       { "<M-Up>", desc = "Multi-cursor: add cursor up" },
+--     },
+--     init = function()
+--       vim.g.VM_theme = "neon"
+--       vim.g.VM_maps = {
+--         ["Find Under"] = "<C-n>",
+--         ["Find Subword Under"] = "<C-n>",
+--         ["Add Cursor Down"] = "<M-Down>",
+--         ["Add Cursor Up"] = "<M-Up>",
+--       }
+--     end,
+--   },
+-- }
+
+return {}
