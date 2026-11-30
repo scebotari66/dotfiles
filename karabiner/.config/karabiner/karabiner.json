@@ -4545,6 +4545,30 @@
                                             }
                                         ],
                                         "type": "device_if"
+                                    },
+                                    {
+                                        "expression": "hrm_a_quicktap_until > system.now.milliseconds",
+                                        "type": "expression_if"
+                                    }
+                                ],
+                                "from": { "key_code": "a" },
+                                "to": [{ "key_code": "a" }],
+                                "type": "basic"
+                            },
+                            {
+                                "conditions": [
+                                    {
+                                        "identifiers": [
+                                            {
+                                                "product_id": 835,
+                                                "vendor_id": 1452
+                                            },
+                                            {
+                                                "product_id": 615,
+                                                "vendor_id": 76
+                                            }
+                                        ],
+                                        "type": "device_if"
                                     }
                                 ],
                                 "from": { "key_code": "a" },
@@ -4559,6 +4583,12 @@
                                 },
                                 "to_if_alone": [
                                     {
+                                        "set_variable": {
+                                            "expression": "system.now.milliseconds + 200",
+                                            "name": "hrm_a_quicktap_until"
+                                        }
+                                    },
+                                    {
                                         "halt": true,
                                         "key_code": "a"
                                     }
@@ -4569,6 +4599,30 @@
                                         "key_code": "left_control"
                                     }
                                 ],
+                                "type": "basic"
+                            },
+                            {
+                                "conditions": [
+                                    {
+                                        "identifiers": [
+                                            {
+                                                "product_id": 835,
+                                                "vendor_id": 1452
+                                            },
+                                            {
+                                                "product_id": 615,
+                                                "vendor_id": 76
+                                            }
+                                        ],
+                                        "type": "device_if"
+                                    },
+                                    {
+                                        "expression": "hrm_s_quicktap_until > system.now.milliseconds",
+                                        "type": "expression_if"
+                                    }
+                                ],
+                                "from": { "key_code": "s" },
+                                "to": [{ "key_code": "s" }],
                                 "type": "basic"
                             },
                             {
@@ -4599,6 +4653,12 @@
                                 },
                                 "to_if_alone": [
                                     {
+                                        "set_variable": {
+                                            "expression": "system.now.milliseconds + 200",
+                                            "name": "hrm_s_quicktap_until"
+                                        }
+                                    },
+                                    {
                                         "halt": true,
                                         "key_code": "s"
                                     }
@@ -4609,6 +4669,30 @@
                                         "key_code": "left_option"
                                     }
                                 ],
+                                "type": "basic"
+                            },
+                            {
+                                "conditions": [
+                                    {
+                                        "identifiers": [
+                                            {
+                                                "product_id": 835,
+                                                "vendor_id": 1452
+                                            },
+                                            {
+                                                "product_id": 615,
+                                                "vendor_id": 76
+                                            }
+                                        ],
+                                        "type": "device_if"
+                                    },
+                                    {
+                                        "expression": "hrm_d_quicktap_until > system.now.milliseconds",
+                                        "type": "expression_if"
+                                    }
+                                ],
+                                "from": { "key_code": "d" },
+                                "to": [{ "key_code": "d" }],
                                 "type": "basic"
                             },
                             {
@@ -4639,6 +4723,12 @@
                                 },
                                 "to_if_alone": [
                                     {
+                                        "set_variable": {
+                                            "expression": "system.now.milliseconds + 200",
+                                            "name": "hrm_d_quicktap_until"
+                                        }
+                                    },
+                                    {
                                         "halt": true,
                                         "key_code": "d"
                                     }
@@ -4649,6 +4739,30 @@
                                         "key_code": "left_command"
                                     }
                                 ],
+                                "type": "basic"
+                            },
+                            {
+                                "conditions": [
+                                    {
+                                        "identifiers": [
+                                            {
+                                                "product_id": 835,
+                                                "vendor_id": 1452
+                                            },
+                                            {
+                                                "product_id": 615,
+                                                "vendor_id": 76
+                                            }
+                                        ],
+                                        "type": "device_if"
+                                    },
+                                    {
+                                        "expression": "hrm_f_quicktap_until > system.now.milliseconds",
+                                        "type": "expression_if"
+                                    }
+                                ],
+                                "from": { "key_code": "f" },
+                                "to": [{ "key_code": "f" }],
                                 "type": "basic"
                             },
                             {
@@ -4679,6 +4793,12 @@
                                 },
                                 "to_if_alone": [
                                     {
+                                        "set_variable": {
+                                            "expression": "system.now.milliseconds + 200",
+                                            "name": "hrm_f_quicktap_until"
+                                        }
+                                    },
+                                    {
                                         "halt": true,
                                         "key_code": "f"
                                     }
@@ -4689,6 +4809,30 @@
                                         "key_code": "left_shift"
                                     }
                                 ],
+                                "type": "basic"
+                            },
+                            {
+                                "conditions": [
+                                    {
+                                        "identifiers": [
+                                            {
+                                                "product_id": 835,
+                                                "vendor_id": 1452
+                                            },
+                                            {
+                                                "product_id": 615,
+                                                "vendor_id": 76
+                                            }
+                                        ],
+                                        "type": "device_if"
+                                    },
+                                    {
+                                        "expression": "hrm_semicolon_quicktap_until > system.now.milliseconds",
+                                        "type": "expression_if"
+                                    }
+                                ],
+                                "from": { "key_code": "semicolon" },
+                                "to": [{ "key_code": "semicolon" }],
                                 "type": "basic"
                             },
                             {
@@ -4719,6 +4863,12 @@
                                 },
                                 "to_if_alone": [
                                     {
+                                        "set_variable": {
+                                            "expression": "system.now.milliseconds + 200",
+                                            "name": "hrm_semicolon_quicktap_until"
+                                        }
+                                    },
+                                    {
                                         "halt": true,
                                         "key_code": "semicolon"
                                     }
@@ -4729,6 +4879,30 @@
                                         "key_code": "right_control"
                                     }
                                 ],
+                                "type": "basic"
+                            },
+                            {
+                                "conditions": [
+                                    {
+                                        "identifiers": [
+                                            {
+                                                "product_id": 835,
+                                                "vendor_id": 1452
+                                            },
+                                            {
+                                                "product_id": 615,
+                                                "vendor_id": 76
+                                            }
+                                        ],
+                                        "type": "device_if"
+                                    },
+                                    {
+                                        "expression": "hrm_l_quicktap_until > system.now.milliseconds",
+                                        "type": "expression_if"
+                                    }
+                                ],
+                                "from": { "key_code": "l" },
+                                "to": [{ "key_code": "l" }],
                                 "type": "basic"
                             },
                             {
@@ -4759,6 +4933,12 @@
                                 },
                                 "to_if_alone": [
                                     {
+                                        "set_variable": {
+                                            "expression": "system.now.milliseconds + 200",
+                                            "name": "hrm_l_quicktap_until"
+                                        }
+                                    },
+                                    {
                                         "halt": true,
                                         "key_code": "l"
                                     }
@@ -4769,6 +4949,30 @@
                                         "key_code": "right_option"
                                     }
                                 ],
+                                "type": "basic"
+                            },
+                            {
+                                "conditions": [
+                                    {
+                                        "identifiers": [
+                                            {
+                                                "product_id": 835,
+                                                "vendor_id": 1452
+                                            },
+                                            {
+                                                "product_id": 615,
+                                                "vendor_id": 76
+                                            }
+                                        ],
+                                        "type": "device_if"
+                                    },
+                                    {
+                                        "expression": "hrm_k_quicktap_until > system.now.milliseconds",
+                                        "type": "expression_if"
+                                    }
+                                ],
+                                "from": { "key_code": "k" },
+                                "to": [{ "key_code": "k" }],
                                 "type": "basic"
                             },
                             {
@@ -4799,6 +5003,12 @@
                                 },
                                 "to_if_alone": [
                                     {
+                                        "set_variable": {
+                                            "expression": "system.now.milliseconds + 200",
+                                            "name": "hrm_k_quicktap_until"
+                                        }
+                                    },
+                                    {
                                         "halt": true,
                                         "key_code": "k"
                                     }
@@ -4809,6 +5019,30 @@
                                         "key_code": "left_command"
                                     }
                                 ],
+                                "type": "basic"
+                            },
+                            {
+                                "conditions": [
+                                    {
+                                        "identifiers": [
+                                            {
+                                                "product_id": 835,
+                                                "vendor_id": 1452
+                                            },
+                                            {
+                                                "product_id": 615,
+                                                "vendor_id": 76
+                                            }
+                                        ],
+                                        "type": "device_if"
+                                    },
+                                    {
+                                        "expression": "hrm_j_quicktap_until > system.now.milliseconds",
+                                        "type": "expression_if"
+                                    }
+                                ],
+                                "from": { "key_code": "j" },
+                                "to": [{ "key_code": "j" }],
                                 "type": "basic"
                             },
                             {
@@ -4838,6 +5072,12 @@
                                     "to_if_invoked": [{ "key_code": "vk_none" }]
                                 },
                                 "to_if_alone": [
+                                    {
+                                        "set_variable": {
+                                            "expression": "system.now.milliseconds + 200",
+                                            "name": "hrm_j_quicktap_until"
+                                        }
+                                    },
                                     {
                                         "halt": true,
                                         "key_code": "j"
