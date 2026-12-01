@@ -1,8 +1,6 @@
 [user]
 	name  = Serghei Cebotari
 	email = cebotariserghei@gmail.com
-[include]
-	path = ~/.gitconfig_local
 [fetch]
 	prune = true
 [merge]
@@ -95,3 +93,6 @@
 	excludesfile = ~/.gitignore
 [diff]
 	tool = meld
+# Machine-specific overrides; keep last so they win over everything above
+[include]
+	path = ~/.gitconfig.local
