@@ -9,8 +9,3 @@ git:
     - develop
 gui:
   skipDiscardChangeWarning: true
-keybinding:
-  universal:
-    # temporarily disable it, as it is used in tig,
-    # and I sometimes accidentally access it
-    quit: <disabled>
