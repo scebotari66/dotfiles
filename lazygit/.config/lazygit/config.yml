@@ -9,3 +9,5 @@ git:
     - develop
 gui:
   skipDiscardChangeWarning: true
+update:
+  method: never
