@@ -1,7 +1,4 @@
 git:
-  diffRenderers:
-    - colorArg: always
-      command: diff-so-fancy
   mainBranches:
     # updated to add "develop"
     - master
